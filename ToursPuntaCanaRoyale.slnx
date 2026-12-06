@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Conexion a BaseDeDatos(DATA)/Conexion a BaseDeDatos(DATA).csproj" />
+  <Project Path="../Formularios/Formularios.csproj" />
+  <Project Path="../Model/Model.csproj" />
+  <Project Path="../_Servicios/_Servicios.csproj" />
+</Solution>
